@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   scan:
-    uses: jineshptl/security-platform/.github/workflows/scan.yml@4246ca7da7b7739daaf79d363c90521f5c0cf6d3 # v1.1.0
+    uses: jineshptl/security-platform/.github/workflows/scan.yml@a17bc2a581c281bd725971b44cc6e6b142f37bf0 # v1.1.1
