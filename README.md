@@ -11,3 +11,16 @@ For scanning only. Never run `terraform apply`.
 terraform init
 terraform validate
 ```
+
+## How it works
+
+    main.tf -> one S3 bucket, public access blocked
+    pull request -> scan -> merge
+
+The scan checks the provider version, not the bucket settings.
+
+## Files
+
+- `main.tf`: the bucket
+- `.terraform.lock.hcl`: exact provider version, the scan reads this
+- `.github/workflows/security.yml`: runs the security scan
